@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+height: 100vh;
+}
+
+@font-face {
+    font-family: 'under-1';
+    src: url(../font/MonsterFriendFore.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+    h1{
+        font-size: 75px;
+        color: white;
+        font-family: 'under-1';
+        width: 500px
+    }
+
+
+html{
+    cursor: url(../img/cursor.png) 30 30, auto;
+}
+
+body{
+    background-image: url('../img/fundo.gif');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+.mosquito1{
+    width: 90px;
+    height: 90px;
+}
+.mosquito2{
+    width: 105px;
+    height: 105px;
+}
+.mosquito3{
+    width: 130px;
+    height: 130px;
+}
+.ladoA{
+    transform: scaleX(-1);
+}
+.ladoB{
+    transform: scaleX(1);
+}
+.painel{
+    position: absolute;
+    width: 250px;
+    padding: 10px;
+    left: 0px;
+    bottom: 0px;
+    margin-right: auto;
+    background-color: rgb(0, 0, 0);
+    border-style: solid;
+    border-width: 10px;
+    border-color: white;
+    display: flex;
+    justify-content: center;   
+    padding: 30px;
+    opacity: 0.7;
+}
+
+.vida{
+    float: left;
+}
+.cronometro{
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+}

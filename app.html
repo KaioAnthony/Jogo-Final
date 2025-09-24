@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mata mosquito</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="/js/jogo.js"></script>
+</head>
+<body onresize="ajustaTamanhoPalcoJogo();">
+    
+    <div class="painel">
+        <table>
+            <tr>
+                <td>
+                    <div class="vidas">
+                        <img id="v1" style="width: 50px;" src="img/coracao_cheio.png" alt="">
+                        <img id="v2" style="width: 50px;" src="img/coracao_cheio.png" alt="">
+                        <img id="v3" style="width: 50px;" src="img/coracao_cheio.png" alt="">
+            
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cronometro">
+                       <h4 style="color: white;">Tempo Restante: <span id="cronometro"></span></h4> 
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="pontos">
+                        <h4 style="color: white;">Pontos: <span id="pontos"></span></h4>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+        
+
+    <script>
+        document.getElementById('cronometro').innerHTML = tempo;
+        document.getElementById('pontos').innerHTML = pontos
+
+        setInterval(function(){
+           posicaoRandomica();
+        }, criaMosquitoTempo);
+    </script>
+
+</body>
+</html>
